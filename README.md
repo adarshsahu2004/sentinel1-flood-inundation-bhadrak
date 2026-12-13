@@ -48,15 +48,15 @@ Flood water is flat, so it looks dark in radar. A fixed dark limit was used beca
 Rainfall (CHIRPS) in the 12 days before each date: 159 mm, 348 mm and 83 mm. The ranking of dates (16 Aug largest, 28 Aug smallest) held in every setting tested.
 
 ### Maps
-![Flood frequency](figures/frequency_map_bhadrak.png)
-![Maximum extent and cropland](figures/max_extent_cropland_map_bhadrak.png)
-![Flood on 16 August](figures/flood_16_august_map_bhadrak.png)
+![Flood frequency](Figuers/frequency_map_bhadrak.png)
+![Maximum extent and cropland](Figuers/max_extent_cropland_map_bhadrak.png)
+![Flood on 16 August](Figuers/flood_16_august_map_bhadrak.png)
 
 ### Charts
-![Time series](figures/flagged_area_time_series.png)
-![Same pixels in three years](figures/flagged_pixels_by_year.png)
-![Optical wetness gap](figures/optical_gap_by_year.png)
-![Rainfall](figures/rainfall_july_august_2026.png)
+![Time series](Figuers/flagged_area_time_series.png)
+![Same pixels in three years](Figuers/flagged_pixels_by_year.png)
+![Optical wetness gap](Figuers/optical_gap_by_year.png)
+![Rainfall](Figuers/rainfall_july_august_2026.png)
 
 ## How the result was checked
 - Radar time series of the flagged pixels, and the same pixels in 2024 and 2025.
@@ -77,7 +77,7 @@ Rainfall (CHIRPS) in the 12 days before each date: 159 mm, 348 mm and 83 mm. The
 ## Repository contents
 - `bhadrak_flood_analysis.ipynb` : full analysis, run top to bottom
 - `data/` : result tables (CSV), GeoTIFF layers and district boundary
-- `figures/` : charts and QGIS maps
+- `Figuers/` : charts and QGIS maps
 
 ## How to run
 1. Install Python and run `pip install earthengine-api geemap pandas numpy matplotlib`.
