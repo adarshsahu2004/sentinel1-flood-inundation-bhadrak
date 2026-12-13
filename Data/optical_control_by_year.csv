@@ -1,0 +1,5 @@
+year,date,district seen clearly (%),average MNDWI inside flood area,average MNDWI outside,water inside (MNDWI > 0.3) (%),water outside (MNDWI > 0.3) (%),gap inside minus outside (MNDWI)
+2024,2024-09-05,76,-0.14,-0.13,7,15,-0.01
+2026,2026-09-05,97,0.53,0.06,84,25,0.47
+2026,2026-09-07,93,0.43,-0.01,70,17,0.44
+2026,2026-09-27,95,0.58,-0.05,78,22,0.63
